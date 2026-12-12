@@ -20,7 +20,7 @@
 
 
 ## Output:
-<img width="300" height="200" alt="Screenshot 2026-12-12 081641" src="https://github.com/user-attachments/assets/9a6d6b2d-7ff9-4b08-a99d-b8b3ab9cbc6e" />
+<img width="500" height="400" alt="Screenshot 2026-12-12 081641" src="https://github.com/user-attachments/assets/9a6d6b2d-7ff9-4b08-a99d-b8b3ab9cbc6e" />
 
 
 ### Name: Ashika D
